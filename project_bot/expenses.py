@@ -11,7 +11,7 @@ bot = Bot(token=os.environ["BOT_TOKEN"])
 dp = Dispatcher()
 dp.message.filter(F.chat.type == "private")
 
-
+#нейросеть начало
 def get_expenses(user_id):
     month = datetime.now().strftime("%Y-%m")
 
@@ -22,7 +22,7 @@ def get_expenses(user_id):
         """,
         (user_id, month)
     ).fetchall()
-
+#нейросеть конец
 
 def get_total(user_id):
     expenses = get_expenses(user_id)
