@@ -12,6 +12,7 @@ dp = Dispatcher()
 dp.message.filter(F.chat.type == "private")
 
 
+#нейросеть начало
 def create_chart(statistics_dict):
 
     sorted_items = sorted(
@@ -158,3 +159,4 @@ def create_chart(statistics_dict):
     finally:
 
         plt.close(fig)
+        #нейросеть конец
