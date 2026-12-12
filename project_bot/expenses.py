@@ -32,6 +32,7 @@ def get_total(user_id):
     )
 
 
+#нейросеть начало
 def get_limit(user_id):
     result = db.execute(
         "SELECT amount FROM limits WHERE user_id = ?",
@@ -42,6 +43,7 @@ def get_limit(user_id):
         return None
 
     return result[0]
+#нейросеть конец. Остальное по образцу
 
 
 def save_limit(user_id, limit):
