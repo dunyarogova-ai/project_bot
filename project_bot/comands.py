@@ -22,7 +22,7 @@ dp.message.filter(F.chat.type == "private")
 @dp.message(CommandStart())
 async def start(message: Message):
 
-    waiting.pop(message.from_user.id, None)
+    waiting.pop(message.from_user.id, None) #нейросеть, остальное по этому образцу
 
     await message.answer(
         "💸 Студенческий кошелёк\n\n"
