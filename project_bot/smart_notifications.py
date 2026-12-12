@@ -16,11 +16,13 @@ dp.message.filter(F.chat.type == "private")
 
 async def check_budget(message):
 
+    #нейросеть начало
     user_id = message.from_user.id
 
     limit = get_limit(user_id)
     total = get_total(user_id)
-
+#нейросеть конец
+    
     if limit is None:
         return
 
@@ -35,6 +37,7 @@ async def check_budget(message):
         if percent < threshold:
             continue
 
+        #по образцу нейросети
         notification = db.execute(
             """
             SELECT threshold FROM notifications
