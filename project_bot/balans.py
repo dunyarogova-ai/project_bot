@@ -20,6 +20,7 @@ dp.message.filter(F.chat.type == "private")
 
 @dp.message(Command("balance"))
 @dp.message(F.text == "💰 Мой баланс")
+#нейросеть начало
 async def balance(message: Message):
 
     user_id = message.from_user.id
@@ -66,3 +67,4 @@ async def balance(message: Message):
         f"{daily_budget_text(user_id)}",
         reply_markup=menu
     )
+    #нейросеть конец
