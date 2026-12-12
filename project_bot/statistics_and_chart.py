@@ -45,6 +45,7 @@ async def statistics(message: Message):
         statistics_dict[category] += amount
 
     total = sum(statistics_dict.values())
+    #нейросеть начало
 
     image_bytes = await asyncio.to_thread(
         create_chart,
@@ -104,6 +105,7 @@ async def statistics(message: Message):
         report = report[:3800] + "\n…\n"
 
         report += f"Всего: {format_money(total)}\n"
+        #нейросеть конец
 
         report += remaining_text(user_id)
 
