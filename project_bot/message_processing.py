@@ -11,7 +11,7 @@ from daily_budget_calculation import daily_budget_text
 from category import categories, categories_menu
 from actions_with_purchases import save_purchase
 
-
+#здесь элемент нейросети сильно перемешаны с написаным нами кодом
 @base.dp.message(F.text)
 async def add_expense(message: Message):
 
